@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Java Backend Developer",
+    "location": "Bengaluru",
+    "description": "Java 17, Spring Boot, Redis, Kafka"
+  },
+  {
+    "title": "Frontend Developer",
+    "location": "Hyderabad",
+    "description": "React, TypeScript, CSS"
+  }
+]
